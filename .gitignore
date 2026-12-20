@@ -1,0 +1,21 @@
+# Local-first habitat data — never commit locations, water points or guardian exports
+*.local.json
+*-export.json
+exports/
+habitat-profiles/
+field-notes/
+photos/
+*.gpx
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+.env
+.env.*
